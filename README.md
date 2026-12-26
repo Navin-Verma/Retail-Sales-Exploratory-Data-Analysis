@@ -167,12 +167,14 @@ Retail-Sales-EDA/
 │   └── sales_transactions_2022_2025.csv
 │
 ├── Visualizations/
+│   ├── correlation_heatmap.png 
+│   ├── customer_age_distribution.png 
+│   ├── customer_gender_distribution.png 
 │   ├── monthly_sales_trend.png
+│   ├── order_status_distribution.png 
 │   ├── quarterly_sales_trend.png
-│   ├── customer_age_distribution.png
-│   ├── customer_gender_distribution.png
-│   ├── top_10_best_selling_products.png
-│   └── correlation_heatmap.png
+│   ├── revenue_by_product_category.png
+│   └── top_10_best_selling_products.png
 │
 ├── Notebook(1).ipynb
 │
